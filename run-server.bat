@@ -1,0 +1,3 @@
+@echo off
+echo Starting Laravel development server...
+php -c php.ini artisan serve 
